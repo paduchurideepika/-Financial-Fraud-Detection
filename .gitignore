@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Large datasets
+data/creditcard.csv
+data/processed/creditcard_clean.csv
+
+# Generated model files
+models/*.pkl
+
+# Temporary files
+*.log
